@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="css/parteartzaileak.css">
+  <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/burger.css">
+    <link rel="stylesheet" href="css/egitaraua.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+
+<body>
+
+    <div class="burger_menu">
+
+    <div class="menu-btn" id="menuBtn">
+    <div>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav">
+    <div class="nav-content">
+        
+        <ul>
+            <li><a href="index.html"><h1 class="burger_phone_names">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names">DENDA</h1></a></li>
+        </ul>
+        <button class="close-btn" id="closeBtn">&#8595</button>
+    </div>
+    </nav>
+
+    <div class="overlay" id="overlay"></div>
+</div>
+<script src="js/burger.js"></script>
+    
+   <nav class="navbar">
+            <ul class="nav-links">
+            <li><a href="index.html"><h1 class="burger_phone_names" style="color: #000;">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names" style="color: #000;">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names" style="color: #000;">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names" style="color: #000;">DENDA</h1></a></li>
+            </ul>
+        </nav>
+
+<div class="mara-wrap">
+
+  <div class="mara-header">
+    
+  </div>
+
+  <div class="mara-line-container">
+    <div class="mara-spine"></div>
+
+    <!-- ── ZINEMA · ZUZENDARIAK ── -->
+    <div class="mara-day-sep">Zinema — Zuzendariak</div>
+
+    <div class="mara-item featured" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar blue">JM</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Julio Medem</p>
+            <p class="mara-role">Zinema zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Donostiako zinegile hau <em>Vacas</em>, <em>Tierra</em> eta <em>Los amantes del Círculo Polar</em> filmen egilea da. Espainiako zine autorean erreferentzia, lirismoa eta sinbolismoa uztartzen ditu Euskal Herriari buruzko begirada bereziari esker.
+          <div class="mara-tags">
+            <span class="mara-tag red">Kafe Antzokia</span>
+            <span class="mara-tag">Proiekzioa + solasaldia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item featured" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar red">AI</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Álex de la Iglesia</p>
+            <p class="mara-role">Zinema zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Bilboko zuzendaria, genero-zinema zorrotz eta pikareskoarengatik ezaguna. <em>El día de la bestia</em>, <em>Crimen Ferpecto</em> eta <em>Balada triste de trompeta</em> filmen egilea. Espainiako Zinema Akademiaren ohiko lehendakaria.
+          <div class="mara-tags">
+            <span class="mara-tag red">Portuzaharra</span>
+            <span class="mara-tag">Aire zabaleko zinema</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar dark">MA</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Montxo Armendáriz</p>
+            <p class="mara-role">Zinema zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Nafarroako zinegile sozial eta poetikoa. <em>Tasio</em> eta <em>Secretos del corazón</em> euskal-nafarroako zinemaren lan ezinbestekoak dira. Goya saria eta Cannesen Urrezko Palmarako izendatua.
+          <div class="mara-tags">
+            <span class="mara-tag red">Kafe Antzokia</span>
+            <span class="mara-tag">Masterclassa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar blue">KS</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Koldo Serra</p>
+            <p class="mara-role">Zinema zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Bilboko zuzendaria, thriller eta atmosferako beldur-zinemaren espezialista. <em>Bosque de sombras</em> eta <em>El Páramo</em> filmengatik ezaguna, karga bisual eta narratibo handikoak.
+          <div class="mara-tags">
+            <span class="mara-tag red">Ondarroako kaia</span>
+            <span class="mara-tag">Gaueko proiekzioa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar red">PU</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Paul Urkijo</p>
+            <p class="mara-role">Zinema zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Gasteizko zuzendari gaztea, euskal mitologia zinema fantastikotik aldarrikatzen duena. Bere lehen filma, <em>Errementari</em>, nazioarteko arrakasta handia izan zen eta euskara genero-zinemaren hizkuntza gisa sendotu zuen.
+          <div class="mara-tags">
+            <span class="mara-tag red">Txurruka plaza</span>
+            <span class="mara-tag">Solasaldi irekia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item featured" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar dark">KA</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Koldo Almandoz</p>
+            <p class="mara-role">Zinegile esperimentala</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Donostiako zinegile anitzeko profila: zuzendaria, idazlea, irrati-aurkezlea eta Farmazia Beltza argitaletxearen sortzailea. Bere filmek Cannesen Kritikaren Astea eta Rotterdameko Jaialdia bisitatu dituzte. Irizar Saria euskal zinemagatik, <em>Oreina</em> filmarekin.
+          <div class="mara-tags">
+            <span class="mara-tag red">Portuzaharra</span>
+            <span class="mara-tag">Proiekzioa + topaketa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ZINEMA · ZUZENDARIAK (emakumeak) ── -->
+    <div class="mara-day-sep">Zinema — Zuzendariak</div>
+
+    <div class="mara-item featured" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar red">IH</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Isabel Herguera</p>
+            <p class="mara-role">Animazio zuzendaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Donostiako zuzendaria, Espainiako animazio-zinemaren aitzindaria. Bere <em>El sueño de la sultana</em> filma Donostiako Zinemaldiko Sail Ofizialean lehiatu zen 2023an, jaialdiaren historian animazioak lehen aldiz hori lortu zuelarik.
+          <div class="mara-tags">
+            <span class="mara-tag red">Kafe Antzokia</span>
+            <span class="mara-tag">Proiekzioa + hitzaldia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar blue">MO</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Maider Oleaga</p>
+            <p class="mara-role">Zuzendaria eta gidoilaria</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Bilboko zuzendaria, dokumentala eta fikzio soziala egiten dituena. Bere lanak memoria, identitatea eta generoa lantzen ditu. Zinemaldiko Gidoi Onena Sari Euskalduna <em>Kuartk Valley</em> filmarekin eta Kimuak hautaketarako aukeratua <em>Irrits</em> lanagatik.
+          <div class="mara-tags">
+            <span class="mara-tag red">Txurruka plaza</span>
+            <span class="mara-tag">Dokumentala + eztabaida</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ARTE BISUALA ── -->
+    <div class="mara-day-sep">Artea — Arte bisualak</div>
+
+    <div class="mara-item featured" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar dark">EA</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Elena Asins</p>
+            <p class="mara-role">Arte kontzeptuala eta konputazionala</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          1967tik Espainiako arte konputazionalaren aitzindaria. Bere lanak abstrakzio geometrikoa, matematika eta musika lantzen ditu. Artes Plásticas Sari Nazionala 2011n eta Bellas Artes Urrezko Domina. Omenezko erakusketa retrospektiboa.
+          <div class="mara-tags">
+            <span class="mara-tag red">Itsasertzeko pasealekua</span>
+            <span class="mara-tag">Erakusketa retrospektiboa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mara-item" onclick="toggle(this)">
+      <div class="mara-card">
+        <div class="mara-card-top">
+          <div class="mara-avatar blue">CI</div>
+          <div class="mara-card-info">
+            <p class="mara-name">Cristina Iglesias</p>
+            <p class="mara-role">Eskultorea</p>
+          </div>
+          <span class="mara-toggle">+</span>
+        </div>
+        <div class="mara-card-body">
+          Nazioartean aitortua den Donostiako eskultorea. Bere instalazio handiek landarediz, uraz eta argiz betetako espazioak sortzen dituzte. MoMA, Guggenheim Bilbao eta Londresko Tate Modern museoak bisitatu ditu bere lanak.
+          <div class="mara-tags">
+            <span class="mara-tag red">Ondarroako kaia</span>
+            <span class="mara-tag">Tokian tokiko instalazioa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/parteartzaileak.js"></script>
+</body>
+</html>

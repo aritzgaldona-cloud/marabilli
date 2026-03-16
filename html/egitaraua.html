@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/burger.css">
+    <link rel="stylesheet" href="css/egitaraua.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Interactivo</title>
+</head>
+<body>
+   <div class="burger_menu">
+
+    <div class="menu-btn" id="menuBtn">
+    <div>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav">
+    <div class="nav-content">
+        
+        <ul>
+            <li><a href="index.html"><h1 class="burger_phone_names">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names">DENDA</h1></a></li>
+        </ul>
+        <button class="close-btn" id="closeBtn">&#8595</button>
+    </div>
+    </nav>
+
+    <div class="overlay" id="overlay"></div>
+</div>
+<script src="js/burger.js"></script>
+    
+   <nav class="navbar">
+            <ul class="nav-links">
+            <li><a href="index.html"><h1 class="burger_phone_names" style="color: #000;">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names" style="color: #000;">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names" style="color: #000;">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names" style="color: #000;">DENDA</h1></a></li>
+            </ul>
+        </nav>
+
+    <div class="maps">
+        <div class="center_map">
+            <img class="img_map" src="/images/mapa_transparentee.png" alt="map">
+
+            <button class="button_1 yes" id="button_1"></button>
+            <button class="button_2 yes" id="button_2"></button>
+            <button class="button_3 yes" id="button_3"></button>
+            <button class="button_4 yes" id="button_4"></button>
+            <button class="button_5 yes" id="button_5"></button>
+        </div>
+    </div> 
+
+   <div class="eskuin_informazioa">
+    
+        <div class="informazioa" id="1_btn" hidden> 
+            <br>
+            <h1>ARRIGORRI HONDARTZA</h1>
+            <div class="argazkia"><img class="image-link-2" src="https://turismovasco.com/wp-content/uploads/2021/02/playa-arrigorri-Ondarroa-qu%C3%A9-ver-Ondarroa.jpg" alt="hondartza"></div>
+            <h2>4</h2>
+            <br>
+            <p>"ttek!" Elektrotxaranga</p>
+            <p class="hora">20:00</p>
+            <br>
+            <h2>5</h2>
+            <br>
+            <p>Ondarruko artisauen azoka</p>
+            <p class="hora">10:00</p>
+            <br>
+            <h2>6</h2>
+            <br>
+            <p>"Entzun nauzu" dantza emanaldia</p>
+            <p class="hora">19:00</p>
+        </div>
+
+        <div class="informazioa" id="2_btn" hidden> 
+            <br>
+            <h1>PORTUKO RAMPI</h1>
+            <div class="argazkia"><img class="image-link" src="https://lea-artibaietamutriku.hitza.eus/site/files/2020/11/portuko-ranpi.jpg" alt="portuko_rampi"></div>
+            <h2>4</h2>
+            <br>
+            <p>"Lumatzak Mj" Dj</p>
+            <p class="hora">00:00</p>
+        </div>
+
+        <div class="informazioa" id="3_btn" hidden>
+            <br> 
+            <h1>BIDE-ONERA ZINEA</h1>
+            <div class="argazkia"><img class="image-link" src="https://preview.free3d.com/img/2020/02/2400328459411784747/jintiwcm.jpg" alt="zinea"></div>
+            <h2>3</h2>
+            <br>
+            <p>"Faisaren Irla" filma</p>
+            <p class="hora">11:00</p>
+            <br>
+            <h2>4</h2>
+            <br>
+            <p>"Izarren Zaunka" filma</p>
+            <p class="hora">11:00</p>
+            <br>
+            <h2>5</h2>
+            <br>
+            <p>"Sultanaren Ametsa" filma</p>
+            <p class="hora">11:00</p>
+            <br>
+            <p>"Jone, batzuetan" filma + zuzendarien elkarrizketa</p>
+            <p class="hora">18:00</p>
+            <br>
+            <h2>6</h2>
+            <br>
+            <p>"Azkena" filma</p>
+            <p class="hora">11:00</p>
+
+           
+        </div>
+
+        <div class="informazioa" id="4_btn" hidden>
+            <br> 
+            <h1>KOFRADIA ZAHARRA</h1>
+            <div class="argazkia"><img class="image-link" src="https://turismo.euskadi.eus/contenidos/h_cultura_y_patrimonio/0000012349_h5_rec_turismo/es_12349/images/FP_ondarroa.jpg" alt="portuko_rampi"></div>
+            <h2>4</h2>
+            <br>
+            <p>Antton Telleria</p>
+            <p class="hora">17:00</p>
+            <br>
+            <p>"Balbea" Antzerkia</p>
+            <p class="hora">19:00</p>
+            <br>
+            <h2>5</h2>
+            <br>
+            <p>Bertsopoteoa: Andoni Egaña, Aissa Intxausti, Oihana Bartra eta Amets Arzallus</p>
+            <p class="hora">13:00</p>
+            <br>
+            <h2>6</h2>
+            <br>
+            <p>"Maspalomas" Filma</p>
+            <p class="hora">17:00</p>
+        </div>
+
+        <div class="informazioa" id="5_btn" hidden> 
+            <br>
+            <h1>MUSIKA PLAZA</h1>
+            <div class="argazkia"><img class="image-link-2" src="https://www.tercerainformacion.es/wp-content/uploads/2018/02/ondarroa.jpg" alt="musika_plaza"></div>
+            <h2>3</h2>
+            <br>
+            <p> Aitziber Garmendia</p>
+            <p class="hora">13:00</p>
+            <br>
+            <p> Bertsosaioa: Jone Uria, Onintza Enbeita, Aitor Etxeberrizarraga eta Xabat Galletebeitia </p>
+            <p class="hora">19:00</p>
+            <br>
+            <p>Olaia Inziarte + Naxker </p>
+            <p class="hora">21:00</p>
+            <br>
+            <h2>4</h2>
+            <br>
+            <p> "Trajea" antzerkia</p>
+            <p class="hora">13:00</p>
+            <br>
+            <h2>5</h2>
+            <br>
+            <p> "Alperrak, tunanteak eta maleanteak" antzerkia</p>
+            <p class="hora">12:00</p>
+            <br>
+            <p> "Dena + Flako Fonki + DJ Malandro" antzerkia</p>
+            <p class="hora">21:00</p>
+             <br>
+            <h2>6</h2>
+            <br>
+            <p> "Abdukzioa, ke barbaridad!" antzerkia</p>
+            <p class="hora">13:00</p>
+        </div>
+    </div>
+<script>
+    // Creamos una función para ocultar todos los divs de información
+    function ocultarTodos() {
+        const todosLosDivs = document.querySelectorAll(".informazioa");
+        todosLosDivs.forEach(div => {
+            div.hidden = true;
+        });
+    }
+
+    // BOTÓN 1
+    const boton1 = document.getElementById("button_1");
+    const info1 = document.getElementById("1_btn");
+    boton1.addEventListener("click", () => { 
+        ocultarTodos(); // Primero escondemos todos
+        info1.hidden = false; // Luego mostramos este
+    });
+
+    // BOTÓN 2
+    const boton2 = document.getElementById("button_2");
+    const info2 = document.getElementById("2_btn");
+    boton2.addEventListener("click", () => { 
+        ocultarTodos();
+        info2.hidden = false; 
+    });
+
+    // BOTÓN 3
+    const boton3 = document.getElementById("button_3");
+    const info3 = document.getElementById("3_btn");
+    boton3.addEventListener("click", () => { 
+        ocultarTodos();
+        info3.hidden = false; 
+    });
+
+    // BOTÓN 4
+    const boton4 = document.getElementById("button_4");
+    const info4 = document.getElementById("4_btn");
+    boton4.addEventListener("click", () => { 
+        ocultarTodos();
+        info4.hidden = false; 
+    });
+
+    // BOTÓN 5
+    const boton5 = document.getElementById("button_5");
+    const info5 = document.getElementById("5_btn");
+    boton5.addEventListener("click", () => { 
+        ocultarTodos();
+        info5.hidden = false; 
+    });
+</script>
+
+</body>
+</html>

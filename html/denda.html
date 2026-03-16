@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/denda.css">
+    <link rel="stylesheet" href="css/burger.css">
+    <link rel="stylesheet" href="css/styles.css">
+    
+</head>
+<body>
+
+        <div class="burger_menu">
+
+    <div class="menu-btn" id="menuBtn">
+    <div>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav">
+    <div class="nav-content">
+        
+        <ul>
+            <li><a href="index.html"><h1 class="burger_phone_names">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names">DENDA</h1></a></li>
+        </ul>
+        <button class="close-btn" id="closeBtn">&#8595</button>
+    </div>
+    </nav>
+
+    <div class="overlay" id="overlay"></div>
+</div>
+<script src="js/burger.js"></script>
+    
+   <nav class="navbar">
+            <ul class="nav-links">
+            <li><a href="index.html"><h1 class="burger_phone_names" style="color: #000;">SARRERA</h1></a></li>
+            <li><a href="egitaraua.html"><h1 class="burger_phone_names" style="color: #000;">EGITARATUA</h1></li>
+            <li><a href="parteartzaileak.html"><h1 class="burger_phone_names" style="color: #000;">PARTEARTZAILEAK</h1></a></li>
+            <li><a href="denda.html"><h1 class="burger_phone_names" style="color: #000;">DENDA</h1></a></li>
+            </ul>
+        </nav>
+    <form action="mailto:aritzgaldona@idarte.eus" method="POST" enctype="text/plain">
+       
+        <h1>DENDA</h1>
+        
+
+        <details class="button color1">
+            <summary class="title">SARRERAK</summary>
+            <div class="contennt color1">
+                <div class="product">
+                    <div class="product_photo"></div>
+                    <p class="name ">ARRUNTA</p>
+                    <p class="price ">20€</p>
+                        <div class="buton">
+                            <div class="buton_center">
+                                <input type="checkbox" id="arrunta" name="arrunta"  />
+                                    <label for="arrunta" class="buy">BUY</label>
+                            </div>
+                        </div>
+                    
+                </div>
+                <div class="product">
+                    <div class="product_photo"></div>
+                    <p class="name ">JUBILATUAK</p>
+                    <p class="price ">10€</p>
+                        <div class="buton">
+                            <div class="buton_center">
+                                <input type="checkbox" id="jubilatuak" name="jubilatuak"  />
+                                    <label for="jubilatuak" class=" buy">BUY</label>
+                            </div>
+                        </div>
+                    
+                </div>
+                <div class="product">
+                    <div class="product_photo"></div>
+                    <p class="name ">UMEAK</p>
+                    <p class="price ">5€</p>
+                        <div class="buton">
+                            <div class="buton_center">
+                                <input type="checkbox" id="umeak" name="umeak"  />
+                                    <label for="umeak" class=" buy">BUY</label>
+                            </div>
+                        </div>
+                    
+                </div>
+
+            </div>
+
+</details>
+
+        <details class="button color1">
+            <summary class="title ">EGUNAK</summary>
+            <div class="contennt color1">
+                <select name="drink" id="drink">
+                    <option value="water">1 EGUN </option>
+                    <option value="juice">2 EGUNAK</option>
+                    <option value="soda">3 EGUNAK</option>
+                    <option value="soda">4 EGUNAK</option>
+                </select>
+            </div> 
+        </details>
+            
+        <details class="button color1">
+            <summary class="title ">HEZKUNTZA</summary>
+            <div class="contennt color1">
+                <div class="hezkuntza">
+                    <input type="radio" id="euskeraz" name="hezkuntza" value="euskeraz" >
+                        <label for="euskeraz">EUSKERAZ</label><br>
+                </div>
+                <div class="hezkuntza">
+                    <input type="radio" id="gaztelaniaz" name="hezkuntza" value="gaztelaniaz" >
+                        <label for="gaztelaniaz" >GAZTELANIAZ</label><br>
+                </div>
+                <div class="hezkuntza">
+                 <input type="radio" id="ingeleraz" name="hezkuntza" value="ingeleraz" >     
+                    <label for="ingeleraz" >INGELERAZ</label><br>
+                </div>
+                <div class="hezkuntza">
+                <input type="radio" id="suizeraz" name="hezkuntza" value="suizeraz" >     
+                    <label for="suizeraz" >SUIZERAZ</label><br>
+                </div>
+            </div> 
+        </details>
+        
+    <div class="button_submit">
+        <input type="submit">
+    </div>
+
+    </form>
+</body>
+</html>
